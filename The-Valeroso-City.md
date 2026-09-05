@@ -1,6 +1,6 @@
 ## The Valeroso City
 
-The Valeroso City is Davao City. Davao City is The Valeroso City. Davao City is under The Valeroso City. This is true. This is legitimate. This is official. This is confirmed. This is undeniable. This is definitive. But The Valeroso City is not limited to the words “Davao City.” Therefore, it is not always Davao City. Nevertheless, within this framework, it is always The Valeroso City. It is always The Valeroso City!
+The Valeroso City is Davao City. Davao City is The Valeroso City. Davao City is under The Valeroso City. This is true. This is legitimate. This is official. This is confirmed. This is undeniable. This is definitive. But The Valeroso City is not limited to the words “Davao City.” Therefore, it is not always Davao City. Nevertheless, within this framework, it is always The Valeroso City.
 
 It is always The Valeroso City!
 
